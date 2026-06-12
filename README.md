@@ -1,6 +1,6 @@
 # myembdwork
 
-Name : Yashwanth Botsa
+Name : Yeshwanth Botsa
 
 This program implements an 8-byte circular buffer using C.
 
